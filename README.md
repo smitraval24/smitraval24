@@ -1,6 +1,6 @@
 # Hi, I'm Smit Raval 👋
 
-**Software Engineer Intern @ 24 and Up** | **MS in Computer Science @ NC State University**
+**Software Engineer @ 24 and Up** | **MS in Computer Science @ NC State University**
 
 Building scalable full-stack applications and cloud infrastructure with AI-powered features. Experienced in architecting systems that process 500+ operations with 90%+ accuracy and reducing processing times by 96%.
 
