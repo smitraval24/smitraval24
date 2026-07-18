@@ -8,8 +8,7 @@ Building scalable full-stack products, AI-powered features, and cloud infrastruc
 
 ### 🚀 What I'm Working On
 
-- Building billing/payments infrastructure, org & team features, and two-way integration sync (Linear/Jira) on the **Outplacer** AI career platform at **24 and Up**
-- Engineering AI document pipelines (CAD/PDF extraction) and cloud-native reliability tooling with **AWS, Terraform, and ECS Fargate**
+- Working on cool stuff.
 - Completed my **M.S. in Computer Science at NC State University** (GPA: 3.67/4.00)
 
 ---
@@ -125,18 +124,6 @@ Building scalable full-stack products, AI-powered features, and cloud infrastruc
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=flat&logo=numpy&logoColor=white)
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=smitraval24&theme=dark&hide_border=false&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub Stats" height="170"/>
-  <img src="https://streak-stats.demolab.com?user=smitraval24&theme=dark&hide_border=false" alt="GitHub Streak" height="170"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=smitraval24&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages"/>
-</p>
 
 ---
 
