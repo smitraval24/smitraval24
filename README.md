@@ -1,15 +1,18 @@
 # Hi, I'm Smit Raval 👋
 
-**Software Engineer @ 24 and Up** | **M.S. in Computer Science, NC State University**
+**Software Engineer at 24 and Up** · Raleigh, NC · M.S. in Computer Science, NC State University
 
-Building scalable full-stack products, AI-powered features, and cloud infrastructure. I focus on payments/billing correctness, event-driven backends, and AI document pipelines — with an eye for idempotency, reliability, and clean system design.
+**[Portfolio](https://smitraval24.github.io/) · [Projects](https://smitraval24.github.io/#projects) · [Résumé](https://smitraval24.github.io/#resume) · [LinkedIn](https://www.linkedin.com/in/smit-raval-25108b1bb/)**
 
----
+What happens when someone clicks **Pay** twice? I work on keeping billing accurate when requests repeat, connections drop, or events arrive out of order. At 24 and Up, I also build integrations and AI tools for working with documents.
 
-### 🚀 What I'm Working On
+### 🎯 Featured Projects
 
-- Working on cool stuff.
-- Completed my **M.S. in Computer Science at NC State University** (GPA: 3.67/4.00)
+| Project | How it works |
+| --- | --- |
+| [Autonomous recovery](https://github.com/smitraval24/hack_ncstate) | Our team turned CloudWatch alerts into tested code patches and deployed them on ECS Fargate. We cut average recovery time by **about 88% in controlled tests** and placed [third in the AWS track at Hack_NCState 2026](https://devpost.com/software/hack1-owqf4x). |
+| [High-availability failover](https://github.com/smitraval24/high-availability-failover) | PostgreSQL streams changes to a standby server. I wrote 17 Ansible playbooks to handle deployment, failover and the switch back to the primary. |
+| [Multithreaded chat](https://github.com/smitraval24/Multi-Threaded-Chat-System) | I built a group chat server in C with one thread per connection. A separate listener on the client lets messages arrive while you type. |
 
 ---
 
@@ -45,22 +48,6 @@ Building scalable full-stack products, AI-powered features, and cloud infrastruc
 `.NET Core` `Angular` `SSMS`
 - Revamped a .NET/Angular employee portal for 200+ users with role-based access, reducing unauthorized attempts by 90%
 - Optimized SQL queries in SSMS, improving report-generation performance and system reliability
-
----
-
-### 🎯 Featured Projects
-
-#### [Autonomous Recovery System](https://github.com/smitraval24/hack_ncstate) — AI-Driven Self-Healing Platform · *Hackathon*
-`AWS` `Terraform` `Lambda` `ECS Fargate` `RAG` `Gemini 1.5 Pro` `GitHub Actions` `Docker`
-- Architected an AI-driven self-healing platform on AWS using ECS Fargate, Lambda, CloudWatch, and ALB with Terraform IaC, automating incident detection through recovery — achieving **88% faster MTTR**
-- Developed a dual-Lambda architecture with a Fault Router extracting CloudWatch incident context and integrating Backboard.io RAG + Gemini 1.5 Pro for autonomous code-patch generation and repository commits
-- Provisioned complete AWS infrastructure (VPC, ECS, ECR, IAM, CloudWatch) with Terraform, orchestrating blue/green Fargate deployments via a GitHub Actions CI/CD pipeline
-
-#### [High-Availability Failover](https://github.com/smitraval24/High-Availability-Failover) — Fault-Tolerant Infrastructure Platform
-`Ansible` `PostgreSQL` `Docker` `GitHub Actions` `Nginx` `systemd`
-- Built an automated failover system with PostgreSQL WAL streaming replication, achieving **zero-downtime** switchover between primary and standby servers
-- Engineered 17 Ansible playbooks automating deploy, failover, and failback workflows, cutting manual intervention and accelerating recovery across nodes
-- Implemented health monitoring with automated failover triggers, Nginx load balancing, and a CI/CD pipeline for continuous deployment to multi-server infrastructure
 
 ---
 
@@ -134,13 +121,12 @@ Building scalable full-stack products, AI-powered features, and cloud infrastruc
 - 💳 Built exactly-once billing/usage-metering and a multi-tenant Stripe Connect invoicing platform for an AI career platform
 - 🔌 Shipped a provider-agnostic two-way Linear/Jira integration sync with MCP tooling
 - 🧩 Engineered a Python/FastAPI CAD+PDF extraction engine with PDF↔DXF alignment and an AI classifier
-- ☁️ Built an AWS self-healing platform achieving **88% faster MTTR** at a hackathon
 
 ---
 
 ### 📫 Let's Connect!
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/smit-sunilkumar-raval-25108b1bb/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/smit-raval-25108b1bb/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:smit24raval@gmail.com)
 
 **💡 Open to Software Engineering opportunities!**
